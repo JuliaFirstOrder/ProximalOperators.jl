@@ -1,6 +1,6 @@
 name: Benchmark
 on:
-  pull_request_target:
+  pull_request:
     branches: [ master ]
 permissions:
   pull-requests: write    # needed to post comments
